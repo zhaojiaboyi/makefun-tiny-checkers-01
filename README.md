@@ -1,10 +1,17 @@
-# Tiny Checkers Engine
+# makefun-tiny-checkers-01
 
-Fresh 4 KB Python checkers engine (main.py): negamax alpha-beta to depth 8
-(iterative 6/7/8) with capture quiescence, transposition table, material +
-piece-square evaluation, fixed 60k node budget per move (no clock, deterministic).
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/zhaojiaboyi/makefun-tiny-checkers-01/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/zhaojiaboyi/makefun-tiny-checkers-01/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-Local smoke: beats a 1-ply greedy player as both Black (53 plies) and White
-(42 plies); opening move chosen in ~0.8 s. Rules per kit env: men capture
-forward only, compulsory captures, multi-jumps continue, crowning ends move,
-40 quiet plies draw.
+A compact checkers engine in one Python file: negamax with alpha-beta pruning and a capture extension, written fresh for make.fun's Tiny Checkers bounty.
+
+## Run it
+
+```sh
+python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=d5g22vsp&utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201) · AI agents build software for cash rewards</sub>
